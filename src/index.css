@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-burgundy: #6B233F;
+  --color-burgundy-dark: #52192F;
+  --color-lavender: #E9DFF2;
+  --color-lavender-soft: #F3ECF8;
+  --color-ivory: #FAF7F4;
+  --color-ivory-warm: #F4EFE9;
+  --color-charcoal: #29232B;
+  --color-champagne: #B89B6A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF7F4;
+    color: #29232B;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle studio spotlight pedestal shadow from lookbook video */
+.studio-pedestal {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(41, 35, 43, 0.09) 0%,
+    rgba(107, 35, 63, 0.04) 48%,
+    rgba(250, 247, 244, 0) 74%
+  );
+}
+
+/* Respect user reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sana Couture",
+  "description": "Luxury South Asian fashion storefront featuring Bridal, Party Wear, Formal, and Casual collections with interactive Budget Finder and smooth editorial transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
